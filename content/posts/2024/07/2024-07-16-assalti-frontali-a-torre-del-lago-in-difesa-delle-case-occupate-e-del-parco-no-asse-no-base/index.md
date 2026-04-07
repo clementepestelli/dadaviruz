@@ -1,0 +1,10 @@
+---
+title: "Assalti Frontali a Torre del Lago in difesa delle case occupate e del parco. No Asse! No Base!"
+date: 2024-07-16
+categories: 
+  - "senza-categoria"
+---
+
+[![](images/451552487_816577013949102_1246588692934739827_n-1024x768.jpg)](http://localhost:8009/wp-content/uploads/2024/07/451552487_816577013949102_1246588692934739827_n.jpg)
+
+Domenica 14 luglio si è tenuta una vibrante iniziativa presso la casa occupata di Torre del Lago, ribattezzata Spazio Socio Abitativo Giovanni Menichini. Durante l'evento è stato presentato il libro di Militant A intitolato "Cambiare il mondo con il rap", seguito dalla performance musicale di Michael Buomumore e DJ Acidovic, e soprattutto dal concerto degli Assalti Frontali. La storica posse romana ha manifestato solidarietà agli occupanti delle case sottolineando che il diritto all'abitare non può essere negato a nessuno. Questa casa di Torre del Lago, occupata da oltre dieci anni, ha ospitato numerose famiglie nel corso degli anni, con bambini nati e cresciuti al suo interno, e ha visto anche la scomparsa di una persona. In un'iniziativa di autogestione, la casa ha offerto servizi che normalmente sarebbero di competenza del comune. Oltre alla questione dell'abitare, un altro tema centrale della serata è stata la difesa del parco circostante. Durante l'iniziativa, è stato ribadito il rifiuto dell'asse di penetrazione, ma soprattutto l'opposizione alla presenza della base NATO a Coltano. L'evento, organizzato dalla Brigata Mutuo Sociale per l'Abitare, ha visto la partecipazione di diverse associazioni tra cui AS.I.A. USB, Potere al Popolo, Cantiere Sociale Versiliese, Insorgiamo Viareggio, Il mercatino delle Autoproduzioni contadine "Liberi Tutte", l'associazione di Amicizia Italia Cuba, Repubblica Viareggina e i Museo Popolare Giak Verdun. Il Museo ha contribuito con l'installazione di un'opera intitolata "Occupare l'immaginario, Occupare tutto", realizzata su tegole con evidenti riferimenti all'emergenza abitativa. L’opera era già stata esposta alle case occupate della stazione.

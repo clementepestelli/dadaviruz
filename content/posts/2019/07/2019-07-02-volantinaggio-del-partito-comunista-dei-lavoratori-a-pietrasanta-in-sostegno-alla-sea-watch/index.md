@@ -1,0 +1,30 @@
+---
+title: "Volantinaggio del Partito Comunista dei Lavoratori a Pietrasanta in sostegno alla Sea Watch."
+date: 2019-07-02
+categories: 
+  - "senza-categoria"
+---
+
+![](images/seawatch-nave-sequestrata-malta-1024x642.jpg)
+
+Il Partito Comunista dei Lavoratori di Pietrasanta esprime solidarietà al PCA per lo striscione rimosso e intanto annuncia un volantinaggio a favore della SEA Watch giovedì a Pietrasanta. Pubblichiamo integralmente il testo del volantino
+
+**La squallida campagna sulla Sea Watch**
+
+Sulla vicenda di 42 migranti sequestrati in mare per quindici giorni dal ministro degli Interni che ne vieta lo sbarco si sta consumando una squallida campagna di opinione.  
+  
+Il ministro Matteo Salvini grida alla violazione della Legge e del Diritto e invoca l'arresto per l'equipaggio della Sea Watch. Il liberale Corriere della Sera, che pur non è di impostazione governativa, preferisce associarsi alla denuncia di una «manifesta illegalità». Persino il direttore del Fatto Quotidiano, Marco Travaglio, a lungo venerato dalla sinistra riformista, ha riscoperto per l'occasione la propria vocazione giustizialista e manettara, elencando le violazioni di legge da parte della nave, e fornendo al ministro degli Interni un'insospettabile copertura. Per questo campionario di borghesi reazionari o “democratici” la legge diventa il totem cui subordinare ogni principio di giustizia e umanità.
+
+Una vergogna, se solo si parte da dati di fatto incontestabili. I 42 migranti salvati dalla Sea Watch sono fuggiti dalla tortura delle galere libiche, le stesse galere di fatto finanziate dai governi italiani, prima da Minniti poi da Salvini. Nessuno può smentire questa verità. Il governo al-Sarraj, protetto dall'Italia, amministra una parte dei centri di detenzione libici, le milizie private ne gestiscono un'altra parte. La Guardia Costiera libica è legata alle milizie e cogestisce i suoi affari. Le milizie si fanno pagare dalle famiglie dei migranti esibendo i segni delle torture loro inflitte come arma di ricatto. Dopo il pagamento, i migranti partono e la guardia costiera, in cambio di mazzette, punta a riprenderli e a riportarli in galera, dove ricomincia il giro infernale. Altro giro, altre torture, altri soldi. Per tre, quattro, cinque volte. Alcuni migranti della Sea Watch erano partiti più e più volte ripresi dalle stesse canaglie. I “trafficanti di esseri umani” che Salvini denuncia sono gli stessi che lui finanzia ed equipaggia, con tanto di motovedette.
+
+“La Sea Watch ha violato la legge!”. Vero. Ha violato un Decreto sicurezza bis che punta a intimidire e proibire ogni salvataggio in mare che sia sottratto alla Guardia Costiera Libica. Un Decreto sicurezza bis che assegna di fatto al governo libico e ai trafficanti con cui collabora il potere della vita e della morte su decine di migliaia di migranti. Basta che non arrivino sulle nostre coste e Salvini possa lucrare sulla “fine dei flussi”. Ma la riduzione degli arrivi è solo l'altra faccia dell'aumento dei torturati. E dalla tortura si cerca sempre di fuggire, come a volte riescono a fare quelli che scampano alla guardia costiera e ai suoi ripescaggi. La Sea Watch ha semplicemente salvato alcuni di questi. Ha potuto farlo solo addentrandosi nella zona di spettanza libica e solo violando la legge Salvini. Per questo la capitana e il suo equipaggio vanno difesi dalle grinfie del ministro dell'Interno, dei suoi prefetti, di eventuali magistrati compiacenti. E i migranti della nave vanno sbarcati e assistiti, tutti e subito.  
+  
+Ma in questa vicenda c'è anche altro. L'Unione Europea ha dimostrato una volta di più il proprio volto. Ogni governo gioca a scaricare sui propri alleati il fardello degli immigrati per non perdere consenso interno, restare in sella e poter continuare a rapinare i propri salariati. Lo spettro degli immigrati è infatti agitato non solo dalla canea reazionaria di Salvini e dei suoi amici di cordata, ma anche dai campioni liberali ed europeisti, Macron in testa. Gli accordi di Dublino da tutti firmati, Italia inclusa, non è scandaloso solo perché “grava l'Italia dell'onere dell'accoglienza”, ma perché nega diritti e libertà di migrare in Europa a chi fugge da guerre, fame, torture. Peraltro la stessa Unione Europea che rifiuta la ripartizione dei rifugiati e canali umanitari legali per l'immigrazione, copre il governo italiano e la sua Legge: la sentenza della Corte dei Diritti dell'Uomo di Strasburgo che ha respinto il ricorso della Sea Watch ha solo onorato il principio di complicità con Salvini, in una logica di collaborazione tra briganti. I...“diritti dell'Uomo” se ne faranno una ragione.  
+  
+La vicenda della Sea Watch è solo la punta dell'iceberg.
+
+Sono il capitalismo e l'imperialismo i veri responsabili delle migrazioni. Sono le politiche di guerra delle “democrazie”. Le desertificazioni prodotte da saccheggi ambientali e cambi climatici. La rapina – quella sì assolutamente “legale” – che Stati Uniti, Cina, Francia, Italia, Germania, Gran Bretagna, Russia stanno promuovendo in tutto il continente africano, sgomitando tra loro, per procurarsi litio e cobalto, le materie prime indispensabili per le batterie elettriche e le tecnologie informatiche, il nuovo affare del secolo. Molti milioni di africani stanno migrando all'interno dell'Africa stessa, di paese in paese, costretti dalla privazione delle terre e dalla fame. Chi arriva nelle galere libiche, e spera di arrivare in Europa, è solo una goccia nel mare di questa enorme migrazione.
+
+Per questo la risposta alla tragedia dell'immigrazione non può fermarsi alla rivendicazione dell'accoglienza. Accoglienza e apertura dei porti dev'essere sostenuta senza riserve e ambiguità, a maggior ragione senza ammiccamenti obliqui e mascherati al sovranismo reazionario. Ma la battaglia democratica va ricondotta ad una prospettiva anticapitalista e antimperialista, una prospettiva di liberazione senza frontiere, l'unica che possa recidere il male alla radice.
+
+**Partito Comunista dei Lavoratori**

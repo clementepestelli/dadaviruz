@@ -1,0 +1,8 @@
+---
+title: "Diffide per il piano interprovinciale dei rifiuti"
+date: 2012-11-22
+categories: 
+  - "senza-categoria"
+---
+
+[![](images/images.jpg "images")](http://localhost:8009/wp-content/uploads/2010/10/images.jpg) La battaglia per la difesa dell'ambiente contro inceneritori continua, e fa registrare un punto importante a favore di chi non vuole bruciarsi il futuro. Il piano dei rifiuti che la provincia si apprestava a votare era nella piena illegalità per questi motivi la Rete Ambientale della Versilia ha deciso di ricorrere alle vie legali. La Rete Ambientale della Versilia, composta da decine di comitati, con in testa Medicina Democratica ha diffidato il presidente della provincia, gli assessori e i consiglieri Provinciali da adottare il piano interprovinciale così come proposto e chiede di prendere una forte iniziativa politica tesa a modificare la norma regionale che affida alla New Co la raccolta differenziata dei rifiuti in violazione della normativa vigente. L'iniziativa legale ha prodotto immediatamente una presa di posizione da parte dei gruppi di SEL, IDV e Federazione della Sinistra che si sono dichiarati non disposti a votare una piano che sarebbe nell'illegalità Questa presa di posizione non era scontata visto, che alcuni consiglieri provinciali con spvalderia e menefreghismo avevano annunciato di votare qualsiasi piano pur di tenere in piedi la maggioranza. Messi di fronte a precise responsabilità contabili e giudiziarie i gruppi di IDV, SEL e Fedrazione della Sinistra hanno dovuto accettare le richieste della Rete Ambientale e di tutte le persone di buon senso che non vogliono piani sui rifiuti scellerati.

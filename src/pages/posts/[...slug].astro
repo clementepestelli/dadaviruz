@@ -1,0 +1,47 @@
+---
+import { getCollection, render } from 'astro:content';
+import SiteFrame from '../../components/SiteFrame.astro';
+import { formatPostDate, getArchiveMonths, sortPosts } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('posts')).filter((post) => !post.data.draft);
+
+  return posts.map((post) => ({
+    params: { slug: post.id.replace(/\/index\.md$/, '') },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const archives = getArchiveMonths(sortPosts((await getCollection('posts')).filter((post) => !post.data.draft)));
+---
+
+<SiteFrame title={`${post.data.title} | Dada Viruz Project`} description={post.data.description ?? 'Informazione Anticapitalista'} archives={archives}>
+  <article class="max-w-3xl">
+    <a href="/" class="inline-flex text-sm font-black text-zinc-400 transition hover:text-zinc-800">
+      &larr; Archivio
+    </a>
+
+    <header class="mt-6">
+      <h1 class="text-5xl font-black leading-[0.88] tracking-[-0.08em] text-blue-800 md:text-6xl">
+        {post.data.title}
+      </h1>
+      <p class="mt-4 text-sm text-zinc-500">
+        Posted on <time class="font-bold underline decoration-zinc-300 underline-offset-2" datetime={post.data.pubDate.toISOString()}>
+          {formatPostDate.format(post.data.pubDate)}
+        </time>
+        {post.data.author && <> by <span class="font-bold">{post.data.author}</span></>}
+      </p>
+      {post.data.description && (
+        <p class="mt-6 text-xl leading-8 text-zinc-600">
+          {post.data.description}
+        </p>
+      )}
+    </header>
+
+    <div class="post-content mt-10 max-w-none">
+      <Content />
+    </div>
+  </article>
+</SiteFrame>

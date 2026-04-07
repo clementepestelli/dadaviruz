@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { pageUrl, sortPages } from '../lib/pages';
+import type { ArchiveMonth } from '../lib/posts';
+
+interface Props {
+  title?: string;
+  description?: string;
+  archives: ArchiveMonth[];
+}
+
+const {
+  title = 'Dada Viruz Project',
+  description = 'Informazione Anticapitalista',
+  archives,
+} = Astro.props;
+
+const pages = sortPages((await getCollection('pages')).filter((page) => !page.data.draft));
+const navItems = [
+  ['Home', '/'],
+  ...pages.map((page) => [page.data.title, pageUrl(page.id)]),
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="min-h-screen bg-[radial-gradient(circle_at_top,#d9564d_0,#c83e36_46%,#b7352f_100%)] px-4 py-5 text-zinc-800 md:py-7">
+    <div class="mx-auto max-w-[1120px] overflow-hidden rounded-xl bg-white shadow-2xl ring-1 ring-black/10">
+      <header class="site-header flex flex-col gap-6 px-6 py-7 md:flex-row md:items-start md:justify-between md:px-8">
+        <div>
+          <a href="/" class="site-title block text-5xl font-black leading-none tracking-[-0.08em] text-white md:text-6xl">
+            Dada Viruz Project
+          </a>
+          <p class="mt-4 inline-flex -rotate-1 rounded-sm bg-sky-100/90 px-2 py-0.5 text-xs font-black uppercase tracking-[0.24em] text-sky-400 shadow-sm">
+            Informazione Anticapitalista
+          </p>
+        </div>
+
+        <form action="/" class="flex w-full max-w-xs gap-2 md:pt-1">
+          <label class="sr-only" for="search">Search</label>
+          <input id="search" name="q" type="search" class="min-w-0 flex-1 rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100" />
+          <button class="rounded-md bg-indigo-700 px-4 py-2 text-sm font-black text-white shadow-sm transition hover:bg-indigo-800" type="submit">
+            Search
+          </button>
+        </form>
+      </header>
+
+      <nav class="border-y border-black/20 bg-zinc-800">
+        <ul class="flex flex-wrap">
+          {navItems.map(([label, href]) => (
+            <li>
+              <a href={href} class="block border-r border-black/25 px-5 py-4 text-sm font-black text-zinc-300 transition hover:bg-zinc-900 hover:text-white">
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <div class="grid gap-8 bg-gradient-to-b from-zinc-50 to-white px-6 py-8 md:grid-cols-[minmax(0,1fr)_260px] md:px-8">
+        <main>
+          <slot />
+        </main>
+
+        <aside class="space-y-6">
+          <section class="rounded-lg border border-zinc-200 bg-zinc-50 p-3 shadow-sm">
+            <h2 class="rounded-md bg-gradient-to-b from-zinc-200 to-zinc-400 px-3 py-2 text-lg font-black text-zinc-700">
+              Archives
+            </h2>
+            <ul class="mt-3 max-h-[720px] space-y-1 overflow-auto pr-1 text-sm leading-5">
+              {archives.map((archive) => (
+                <li class="flex gap-2">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-400"></span>
+                  <a class="font-bold text-blue-700 hover:text-blue-950 hover:underline" href={archive.href}>
+                    {archive.label}
+                  </a>
+                  <span class="ml-auto text-xs text-zinc-400">{archive.count}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

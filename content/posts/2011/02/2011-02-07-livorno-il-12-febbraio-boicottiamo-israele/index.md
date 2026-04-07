@@ -1,0 +1,10 @@
+---
+title: "Livorno: il 12 febbraio boicottiamo Israele"
+date: 2011-02-07
+categories: 
+  - "senza-categoria"
+---
+
+[![](images/images.jpg "images")](http://localhost:8009/wp-content/uploads/2011/02/images.jpg) SABATO 12 FEBBRAIO 2011, alle ore 14.00 INIZIATIVA NAZIONALE AL PORTO DI LIVORNO CHE OGNI MESE VEDE APPRODARE DECINE DI NAVI MERCANTILI ISRAELIANE AL TERMINAL PASSEGGERI DI FRONTE A PIAZZA DEL LUOGO PIO, Per adesioni : udap.it@gmail.com - Livorno è da anni il più importante scalo italiano di ZIM Integrated Shipping Services, il maggior operatore marittimo israeliano (e tra i primi 12 operatori mondiali), la cui storia è all’origine stessa dello stato di Israele - ZIM è di fatto la compagnia marittima di bandiera di Israele, sebbene sia stata privatizzata e dal 1999 sia sotto il controllo del gruppo multinazionale di Sammy Ofer e famiglia (Ofer Group/Ofer Brothers) - il processo di privatizzazione di ZIM è stato ampiamente “pilotato” dal governo israeliano: la scalata di Ofer non ha infatti messo in discussione i servizi di trasporto e logistici forniti allo stato e alle forze armate israeliane, assolutamente vitali per la sopravvivenza di Israele e la prosecuzione dell’occupazione militare di Gaza e Cisgiordania - il gruppo Ofer – coinvolto in molti settori d’attività: bancario, immobiliare, media, hi-tech, petrolchimica ecc. – è perٍ concentrato nello shipping, ed è tra l’altro l’armatore delle due navi (Carmel Eco-Fresh e Carmel Bio-Top) utilizzate da Agrexco nella rotta Israele-Europa - alcuni servizi ZIM (tra cui quelli verso e dall’America del Sud) scalano non solo Livorno ma anche Vado Ligure, Marsiglia-Fos e Valencia, cioè i tre porti mediterranei toccati anche dalle navi Agrexco, a confermare la complementarietà delle due logistiche (reefer e non) gestite nei diversi scali - non va dimenticato che la scelta di Livorno come hub italiano di ZIM è fortemente legata alla vicinanza di Camp Darby. L’asse USA-Livorno-Israele è una linea essenziale per l’approvvigionamento militare di Israele
+
+**UDAP - Unione Democratica Arabo Palestinese**

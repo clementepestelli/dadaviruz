@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import SiteFrame from '../../../components/SiteFrame.astro';
+import { formatPostDate, getArchiveMonths, getFirstImage, getPostExcerpt, postUrl, sortPosts } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = sortPosts((await getCollection('posts')).filter((post) => !post.data.draft));
+  const archives = getArchiveMonths(posts);
+
+  return archives.map((archive) => ({
+    params: {
+      year: String(archive.year),
+      month: String(archive.month).padStart(2, '0'),
+    },
+    props: {
+      archive,
+      posts,
+      archives,
+    },
+  }));
+}
+
+const { archive, posts, archives } = Astro.props;
+const archivePosts = posts.filter((post) => (
+  post.data.pubDate.getFullYear() === archive.year &&
+  post.data.pubDate.getMonth() + 1 === archive.month
+));
+---
+
+<SiteFrame title={`${archive.label} | Dada Viruz Project`} description="Informazione Anticapitalista" archives={archives}>
+  <section>
+    <a href="/" class="inline-flex text-sm font-black text-zinc-400 transition hover:text-zinc-800">
+      &larr; Archivio completo
+    </a>
+    <h1 class="mt-5 text-5xl font-black leading-[0.88] tracking-[-0.08em] text-blue-800 md:text-6xl">
+      {archive.label}
+    </h1>
+    <p class="mt-3 text-sm font-bold text-zinc-500">{archive.count} post</p>
+
+    <div class="mt-8 grid gap-5">
+      {archivePosts.map((post) => {
+        const image = getFirstImage(post);
+        return (
+          <article class="group grid gap-4 rounded-xl border border-zinc-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:grid-cols-[150px_1fr]">
+            {image ? (
+              <a href={postUrl(post.id)} class="block overflow-hidden rounded-md bg-zinc-200">
+                <img src={image} alt="" class="h-32 w-full object-cover transition duration-500 group-hover:scale-[1.04]" loading="lazy" />
+              </a>
+            ) : (
+              <div class="flex h-32 items-end rounded-md bg-zinc-800 p-3 text-white">
+                <span class="text-3xl font-black tracking-[-0.08em]">{post.data.pubDate.getFullYear()}</span>
+              </div>
+            )}
+
+            <div>
+              <time datetime={post.data.pubDate.toISOString()} class="text-xs font-black uppercase tracking-[0.16em] text-zinc-400">
+                {formatPostDate.format(post.data.pubDate)}
+              </time>
+              <h2 class="mt-2 text-2xl font-black leading-[0.95] tracking-[-0.05em] text-blue-800">
+                <a href={postUrl(post.id)} class="hover:text-blue-950">{post.data.title}</a>
+              </h2>
+              <p class="mt-3 text-sm leading-6 text-zinc-600">{getPostExcerpt(post, 170)}</p>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</SiteFrame>

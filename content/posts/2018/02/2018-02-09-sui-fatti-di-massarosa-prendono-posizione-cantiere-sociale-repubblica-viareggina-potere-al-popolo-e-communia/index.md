@@ -1,0 +1,28 @@
+---
+title: "Sui fatti di Massarosa prendono posizione Cantiere Sociale, Repubblica Viareggina, Potere al Popolo e Communia"
+date: 2018-02-09
+categories: 
+  - "senza-categoria"
+---
+
+[![](images/WP_20180208_20_39_27_Pro-300x164.jpg)](http://localhost:8009/wp-content/uploads/2018/02/WP_20180208_20_39_27_Pro.jpg)
+
+Il Cantiere Sociale Versiliese ha partecipato stando in prima fila alla mobilitazione antifascista a Massarosa. I gravi fatti di Macerata e tutto il clima di xenofobia e razzismo che sta montando in tutto il paese ha responsabilità precise. I fascisti di Casa Pound non devono avere alcuna agibilità politica e ieri hanno dovuto svolgere la loro assemblea scortati e blindati. Mentre dentro il municipio facevano saluti romani e si raccontavano le loro demagogiche proposte politiche fuori la polizia caricava ingiustificatamente i manifestanti che non si facevano intimorire e si ricomponevano. Ieri eravamo in piazza a Massarosa come lo eravamo il 25 settembre quando facemmo allontanare quattro brutti ceffi neofascisti venuti in quell'occasione a contestare la decisione del consiglio comunale di votare un ordine del giorno che negava gli spazi ai fascisti. Quell'ordine del giorno approvato è stato, di fatto, disatteso ieri sera dal PD e dal suo sindaco Franco Mungai. C'è chi l'antifascismo lo vive come esercizio quotidiano e chi lo usa come slogan elettorale questa è la differenza tra noi e il centrosinista.  
+
+**Cantiere Sociale Versiliese**
+
+ 
+
+Come promesso ieri sera ci siamo ritrovati davanti al Comune di Massarosa per cercare di frenare la scellerata scelta di far parlare ancora una volta in un luogo pubblico esponenti del movimento neofascista Casa Pound. Non ci fermeranno di certo le cariche della polizia, ci ritroverete in piazza ogni qualvolta lo riterremo necessario! Vogliamo però denunciare la solita e aspettata mala gestione della piazza e solidarizzare con tutti i compagni e le compagne colpiti ingiustamente dalla repressione e dai manganelli di Minniti. Una nostra compagna di settanta anni è stata colpita da una manganellata in molto vigliacco mentre parlava. Quanto è accaduto è principalmente responsabilità del sindaco Franco Mungai del PD che poteva trovare alternative legali per non concedere ai fascisti del terzo millennio la sala. Mungai non ha voluto disattendendo anche la delibera che avevano votato a settembre. Si tratta di un grave atto di incoerenza. Ci teniamo a ribadire che gli antifascisti che erano in piazza ieri sera era nel rispetto della costituzione e delle leggi Mancino e Scelba altrettanto non si può dire di chi si è fatto scortare come un criminale per fare la loro adunata xenofoba e razzista.
+
+**Repubblica Viareggina**
+
+ 
+
+‘A Massarosa stasera come a Pavia e Torino e altre città assistiamo ad una gestione dell’ordine pubblico scellerata e irresponsabile’, afferma Potere al Popolo di Viareggio. ‘Cariche, manganellate e provocazioni gratuite. L’incapacita del sindaco del PD Franco Mungai ha rischiato di provocare dei seri problemi di ordine pubblico nel centro di Massarosa, non avendo mantenuto la promessa di negare gli spazi a forze neofasciste come aveva votato in un ODG in consiglio comunale con la sua maggioranza il 25 settembre scorso. Di fronte all’antifascismo aventiniano delle forze del centro sinistra e delle loro strutture sociali e sindacali di consenso. Abbiamo deciso di sostenere un antifascismo popolare e sociale che si riprende le piazze con decisione e coerenza affrontando i manganelli della polizia di Minniti, che a freddo senza alcuna motivazione plausibile ha caricato provocando diversi contusi, tra cui una signora 70enne. Dopo queste tensioni abbiamo deciso di occupare simbolicamente la sede del PD che giudichiamo tra i principali responsabili dello sdoganamento fascista e del grave clima di intolleranza che si respira nel Paese. Sosteniamo dunque oggi più che mai la scelta di manifestare sabato a Macerata, dove la mano terrorista di un ex candidato della Lega Nord stava per compiere una strage. Come Potere al Popolo continueremo a presidiare le piazze e i quartieri per impedire agibilità a chi spaccia odio e intolleranza’.
+
+**Potere al Popolo Viareggio e Massarosa**
+
+La marea nera! Oggi Casapound, ha presentato la sua lista per le candidature al parlamento nella sala consigliare del comune di Massarosa. Proprio in quella sala il 25 settembre scorso, il consiglio comunale a maggioranza PD, si era espresso in maniera ferma e netta per negare spazi pubblici a organizzazioni di chiaro stampo fascista. Promessa non mantenuta, infatti come da pronostici, i fascisti del terzo millennio, si sono presentati in pompa magna, forti dell’ 8% che li vede in consiglio comunale nella limitrofa Lucca, nonostante la nomea di picchiatori che li vede come imputati per diverse risse e aggressioni. Il clima teso anche dai recenti fatti di cronaca, ha portato ad un presidio unitario convocato dall’ANPI che ha visto la partecipazione di un centinaio di partecipanti. Ma all’arrivo dei movimenti antifascisti versiliesi, il clima si è subito surriscaldato, e la polizia non ha esitato minimamente a caricare “democraticamente” ferendo diverse persone. La reazione e la rabbia, hanno portato all’occupazione simbolica della sede del PD di Massarosa, individuata come complice della legittimazione di casapound. Questo è il clima che si respira nella “rossa Toscana”, ma come un po’ in tutta Italia, lo sdoganamento di un soggetto politico come Caspound, che genera e fomenta odio verso immigrati e non solo, tutelati come sempre dalle forze dell’ordine. Da Macerata a Pavia passando per Viareggio, no pasarn!
+
+**Communia Viareggio e Versilia**

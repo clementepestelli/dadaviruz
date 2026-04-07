@@ -1,0 +1,14 @@
+---
+title: "Communia interviene sulle morti sul lavoro. Le vite devono valere più dei profitti."
+date: 2016-05-15
+categories: 
+  - "senza-categoria"
+---
+
+[![13177217\_520630964793218\_5943951616401455133\_n](images/13177217_520630964793218_5943951616401455133_n-300x225.jpg)](http://localhost:8009/wp-content/uploads/2016/05/13177217_520630964793218_5943951616401455133_n.jpg)
+
+Un'altra vita precaria stroncata. Ancora una volta a pagare il dazio è un lavoratore del settore del lapideo, un sessantunenne che dopo essere stato licenziato dal precedente posto di lavoro, aveva trovato un nuovo futuro, una nuova ripartenza, finalmente un contratto a tempo indeterminato, un sogno che dopo molti anni di lavoro usurante, finalmente si era concretizzato.
+
+Questa nuovo dramma arriva a distanza di poche settimane dalla tragedia che ha visto perdere la vita ad altri due cavatori che nel mettere in sicurezza una porzione di cava si sono visti letteralmente franare un monte addosso. Ma quello che riempie le fameliche bocche di politicanti dell’ultima ora e sindacati è una parola che oramai riecheggia in maniera ridondante nelle nostre orecchie, “sicurezza”, additando ai lavoratori la troppa superficialità nel lavoro, quasi declinando la colpa agli stessi lavoratori che oramai troppo frequentemente perdono la vita su queste meravigliose montagne violentate quotidianamente. Invece noi sappiamo benissimo di chi è la colpa, di padroni avidi che che mettono il profitto davanti a tutto, anche alla vita, di politicanti zerbini e succubi di “imprenditori” che a Carrara fanno il bello e cattivo tempo coperti da poteri forti che da troppo tempo hanno posato le mani sulla città. Ed è per questo che a Carrara si continua a morire di lavoro, perché le politiche scellerate sul lavoro, permettono ai padroni, ( è già perché oggi a Carrara ci si rivolge ancora al titolare della cava con l’appellativo di padrone ), di mandare in cava gli operai con il ghiaccio, e non sorprendetevi se sentendo esplodere una mina, si possa notare come il soccorso cava rientri alla base perché il turno è finito, oppure camion con ben oltre 40 tonnellate consentite sfreccino per le strade con una minuscola braga di nylon a sostenere l’enorme blocco d’oro bianco, che oramai per il 75% esce in polvere di carbonato di calcio che serve ad abbellire le pareti di chissà quale toilette di lusso di qualche grande magazzino di lusso o hotel. Per questo non possiamo più parlare di incidenti, ma come dice qualcuno, dobbiamo parlare di guerra, guerra che vede da una parte i padroni che dettano le regole e dall’altra gli sfruttati che spesso e volentieri pagano con la vita regole non scritte e volute da loro. Ancora una volta siamo qui a riaffermare che le nostre vite valgono più dei loro profitti.
+
+**Communia Versilia**

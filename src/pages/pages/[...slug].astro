@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from 'astro:content';
+import SiteFrame from '../../components/SiteFrame.astro';
+import { getArchiveMonths, sortPosts } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const pages = (await getCollection('pages')).filter((page) => !page.data.draft);
+
+  return pages.map((page) => ({
+    params: { slug: page.id.replace(/\/index\.md$/, '') },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+const posts = sortPosts((await getCollection('posts')).filter((post) => !post.data.draft));
+const archives = getArchiveMonths(posts);
+---
+
+<SiteFrame title={`${page.data.title} | Dada Viruz Project`} description={page.data.description ?? 'Informazione Anticapitalista'} archives={archives}>
+  <article class="max-w-3xl">
+    <a href="/" class="inline-flex text-sm font-black text-zinc-400 transition hover:text-zinc-800">
+      &larr; Home
+    </a>
+
+    <header class="mt-6">
+      <h1 class="text-5xl font-black leading-[0.88] tracking-[-0.08em] text-blue-800 md:text-6xl">
+        {page.data.title}
+      </h1>
+    </header>
+
+    <div class="post-content mt-10 max-w-none">
+      <Content />
+    </div>
+  </article>
+</SiteFrame>

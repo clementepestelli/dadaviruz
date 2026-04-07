@@ -24,57 +24,62 @@ const navItems = [
 ---
 
 <BaseLayout title={title} description={description}>
-  <div class="min-h-screen bg-[radial-gradient(circle_at_top,#d9564d_0,#c83e36_46%,#b7352f_100%)] px-4 py-5 text-zinc-800 md:py-7">
-    <div class="mx-auto max-w-[1120px] overflow-hidden rounded-xl bg-white shadow-2xl ring-1 ring-black/10">
-      <header class="site-header flex flex-col gap-6 px-6 py-7 md:flex-row md:items-start md:justify-between md:px-8">
-        <div>
-          <a href="/" class="site-title block text-5xl font-black leading-none tracking-[-0.08em] text-white md:text-6xl">
+  <div class="min-h-screen bg-[#c83e36] text-zinc-900">
+    <header class="site-header border-b border-white/20 px-4 py-5 md:px-8 lg:px-10">
+      <div class="mx-auto flex max-w-[1720px] flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div class="max-w-5xl">
+          <a href="/" class="site-title block text-[clamp(3.4rem,9vw,9.5rem)] font-black leading-[0.74] tracking-[-0.11em] text-white">
             Dada Viruz Project
           </a>
-          <p class="mt-4 inline-flex -rotate-1 rounded-sm bg-sky-100/90 px-2 py-0.5 text-xs font-black uppercase tracking-[0.24em] text-sky-400 shadow-sm">
+          <p class="mt-5 inline-flex -rotate-1 rounded-full border border-white/30 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-[0.28em] text-blue-700 shadow-lg shadow-black/10">
             Informazione Anticapitalista
           </p>
         </div>
 
-        <form action="/" class="flex w-full max-w-xs gap-2 md:pt-1">
+        <!--<form action="/" class="flex w-full max-w-md gap-2 rounded-full border border-white/25 bg-white/15 p-1.5 backdrop-blur md:mb-2">
           <label class="sr-only" for="search">Search</label>
-          <input id="search" name="q" type="search" class="min-w-0 flex-1 rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100" />
-          <button class="rounded-md bg-indigo-700 px-4 py-2 text-sm font-black text-white shadow-sm transition hover:bg-indigo-800" type="submit">
+          <input id="search" name="q" type="search" placeholder="Cerca nell'archivio" class="min-w-0 flex-1 rounded-full border border-transparent bg-white px-4 py-3 text-sm outline-none transition placeholder:text-zinc-400 focus:border-blue-300 focus:ring-2 focus:ring-blue-200" />
+          <button class="rounded-full bg-zinc-950 px-5 py-3 text-sm font-black text-white shadow-sm transition hover:bg-blue-900" type="submit">
             Search
           </button>
-        </form>
-      </header>
+        </form>-->
+      </div>
+    </header>
 
-      <nav class="border-y border-black/20 bg-zinc-800">
-        <ul class="flex flex-wrap">
+    <nav class="sticky top-0 z-20 border-b border-white/10 bg-zinc-950/90 px-4 backdrop-blur md:px-8 lg:px-10">
+      <div class="mx-auto max-w-[1720px] overflow-x-auto">
+        <ul class="flex min-w-max gap-2 py-3">
           {navItems.map(([label, href]) => (
             <li>
-              <a href={href} class="block border-r border-black/25 px-5 py-4 text-sm font-black text-zinc-300 transition hover:bg-zinc-900 hover:text-white">
+              <a href={href} class="block rounded-full px-4 py-2 text-sm font-black text-zinc-300 transition hover:bg-white hover:text-zinc-950">
                 {label}
               </a>
             </li>
           ))}
         </ul>
-      </nav>
+      </div>
+    </nav>
 
-      <div class="grid gap-8 bg-gradient-to-b from-zinc-50 to-white px-6 py-8 md:grid-cols-[minmax(0,1fr)_260px] md:px-8">
-        <main>
-          <slot />
+    <div class="bg-zinc-50 px-4 py-6 md:px-8 lg:px-10 lg:py-10">
+      <div class="mx-auto grid max-w-[1720px] gap-8 xl:grid-cols-[minmax(0,1fr)_320px]">
+        <main class="min-w-0">
+          <div class="rounded-[2rem] border border-zinc-200 bg-white p-4 shadow-sm md:p-6 lg:p-8">
+            <slot />
+          </div>
         </main>
 
-        <aside class="space-y-6">
-          <section class="rounded-lg border border-zinc-200 bg-zinc-50 p-3 shadow-sm">
-            <h2 class="rounded-md bg-gradient-to-b from-zinc-200 to-zinc-400 px-3 py-2 text-lg font-black text-zinc-700">
-              Archives
+        <aside class="space-y-6 xl:sticky xl:top-24 xl:max-h-[calc(100vh-7rem)] xl:self-start xl:overflow-y-auto xl:pr-1">
+          <section>
+            <h2 class="text-sm font-black uppercase tracking-[0.24em] text-zinc-400">
+              Archivio
             </h2>
-            <ul class="mt-3 max-h-[720px] space-y-1 overflow-auto pr-1 text-sm leading-5">
+            <ul class="mt-5 grid grid-cols-2 gap-x-5 gap-y-2 pr-1 text-sm leading-5 xl:grid-cols-1">
               {archives.map((archive) => (
-                <li class="flex gap-2">
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-400"></span>
-                  <a class="font-bold text-blue-700 hover:text-blue-950 hover:underline" href={archive.href}>
-                    {archive.label}
+                <li>
+                  <a class="group flex items-baseline justify-between gap-3 border-b border-zinc-200/80 py-1.5 font-bold text-blue-800 transition hover:border-blue-300 hover:text-blue-950" href={archive.href}>
+                    <span class="group-hover:underline">{archive.label}</span>
+                    <span class="text-xs text-zinc-400">{archive.count}</span>
                   </a>
-                  <span class="ml-auto text-xs text-zinc-400">{archive.count}</span>
                 </li>
               ))}
             </ul>

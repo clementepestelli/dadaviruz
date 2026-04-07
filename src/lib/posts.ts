@@ -10,7 +10,7 @@ export interface ArchiveMonth {
   href: string;
 }
 
-const monthFormatter = new Intl.DateTimeFormat('en-US', {
+const monthFormatter = new Intl.DateTimeFormat('it-IT', {
   month: 'long',
   year: 'numeric',
 });
